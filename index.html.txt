@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MF Garments</title>
+
+  <style>
+    body{
+      margin:0;
+      background:black;
+      color:white;
+      font-family:Arial;
+      text-align:center;
+      overflow:hidden;
+    }
+
+    .bg{
+      position:absolute;
+      width:500px;
+      height:500px;
+      background:purple;
+      filter:blur(150px);
+      opacity:0.4;
+      top:-100px;
+      right:-100px;
+    }
+
+    .container{
+      position:relative;
+      z-index:2;
+      padding:50px 20px;
+    }
+
+    .logo{
+      width:120px;
+      height:120px;
+      border-radius:50%;
+      background:linear-gradient(45deg,#ff00ff,#ffd000);
+      margin:auto;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:40px;
+      font-weight:bold;
+      color:black;
+      animation:pulse 2s infinite;
+    }
+
+    @keyframes pulse{
+      0%{transform:scale(1);}
+      50%{transform:scale(1.08);}
+      100%{transform:scale(1);}
+    }
+
+    h1{
+      font-size:50px;
+      margin-top:20px;
+    }
+
+    p{
+      color:#ccc;
+      font-size:18px;
+    }
+
+    img{
+      width:90%;
+      max-width:600px;
+      border-radius:25px;
+      margin-top:30px;
+      box-shadow:0 0 30px rgba(255,255,255,0.1);
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:30px;
+      padding:15px 30px;
+      background:#ff00ff;
+      color:white;
+      text-decoration:none;
+      border-radius:15px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="container">
+
+  <div class="logo">
+    MF
+  </div>
+
+  <h1>WELCOME TO MF GARMENTS</h1>
+
+  <p>
+    You unlocked the hidden experience 👀
+  </p>
+
+  <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1200&auto=format&fit=crop">
+
+  <br>
+
+  <a class="btn" href="https://instagram.com">
+    Follow Instagram
+  </a>
+
+</div>
+
+</body>
+</html>
